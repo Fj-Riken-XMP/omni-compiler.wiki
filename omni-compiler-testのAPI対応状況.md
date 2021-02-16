@@ -1,5 +1,3 @@
-_last update: 2021/02/16_
-
 ## tests/XMP/local-view/coarray/C
 
 |元ソースファイル|API対応版ソースファイル|対応状況|備考|
@@ -22,3 +20,22 @@ _last update: 2021/02/16_
 | coarray_stride.c | xmpAPI_coarray_stride.c | | |
 | coarray_translation.c | xmpAPI_coarray_translation.c | | |
 | coarray_vector.c | xmpAPI_coarray_vector.c | | |
+
+## tests/XMP/global-view/align/C
+
+|元ソースファイル|API対応版ソースファイル|対応状況|備考|
+|-------------|-------------------|-------|----|
+| offset.c | xmpAPI_offset.c | | |
+| scope.c | xmpAPI_scope.c | | |
+
+## tests/XMP/global-view/bcast
+
+## tests/XMP/global-view/gblock
+
+## tests/XMP/global-view/gmove
+
+## tests/XMP/global-view/loop
+
+## tests/XMP/global-view/reduction
+
+## tests/XMP/global-view/shadow-reflect
