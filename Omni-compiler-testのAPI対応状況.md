@@ -9,7 +9,7 @@
 | coarray_local_get.c | xmpAPI_coarray_local_get.c | | |
 | coarray_local_overlap.c | xmpAPI_coarray_local_overlap.c | | |
 | coarray_local_put.c | xmpAPI_coarray_local_put.c | | |
-| coarray_put_1dim.c | xmpAPI_coarray_put_1dim.c | 作業中 | |
+| coarray_put_1dim.c | xmpAPI_coarray_put_1dim.c | ○ | |
 | coarray_put_2dims.c | xmpAPI_coarray_put_2dims.c | ○ | 佐藤先生実施 |
 | coarray_put_3dims.c | xmpAPI_coarray_put_3dims.c | | |
 | coarray_put_4dims.c | xmpAPI_coarray_put_4dims.c | | |
