@@ -21,7 +21,8 @@
 | coarray_translation.c | xmpAPI_coarray_translation.c | | |
 | coarray_vector.c | xmpAPI_coarray_vector.c | | |
 
-|* エラーの原因について|
+* エラーの原因について
+| 実行するとimage番号0, 1の２回、値のputとチェックを行うが、常にimage番号0へのputを行うコードのため、image番号1の実行時にチェックで値が不一致になる|
 
 ## tests/XMP/global-view/align/C
 
