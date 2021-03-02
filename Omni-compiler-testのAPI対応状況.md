@@ -21,7 +21,7 @@
 | coarray_translation.c | xmpAPI_coarray_translation.c | | |
 | coarray_vector.c | xmpAPI_coarray_vector.c | | |
 
-| * |
+|* エラーの原因について|
 
 ## tests/XMP/global-view/align/C
 
